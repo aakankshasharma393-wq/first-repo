@@ -1,0 +1,144 @@
+:root {
+  --main-color: #121212;
+  --main-light-color: #ffffff;
+  --bg-color: #333333;
+  --pokemon-yellow: #faca15;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--main-color);
+  background-color: var(--bg-color);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: var(--pokemon-yellow);
+}
+
+.search-box {
+  display: flex;
+  gap: 5px;
+}
+
+.search-box input {
+  padding: 4px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 150px;
+}
+
+.load-gif {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: auto;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 80px);
+  gap: 12px;
+}
+
+.loading-text {
+  color: #ffffff;
+  font-family: sans-serif;
+  margin: 0;
+}
+
+.pokedex-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.pokemon-card {
+  background-color: #ffffff;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition:
+    background-color 0.25s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.pokemon-card:hover {
+  background-color: #facc15;
+}
+
+.pokemon-card h3 {
+  margin: 0 0 15px 0;
+  font-family: sans-serif;
+  text-transform: lowercase;
+}
+
+.pokemon-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
+.types {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.type-badge {
+  padding: 4px 10px;
+  color: #ffffff;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 3px;
+}
+
+.poison {
+  background-color: #a040a0;
+}
+.fire {
+  background-color: #f08030;
+  color: #111111;
+}
+.water {
+  background-color: #6890f0;
+  color: #111111;
+}
+.grass {
+  background-color: #78c850;
+  color: #111111;
+}
+.bug {
+  background-color: #a8b820;
+  color: #111111;
+}
+.normal {
+  background-color: #a8a878;
+  color: #111111;
+}
+.electric {
+  background-color: #f8d030;
+  color: #111111;
+}
+.flying {
+  background-color: #a890f0;
+  color: #111111;
+}
